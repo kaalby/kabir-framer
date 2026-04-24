@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-background text-foreground;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #fff 0%, #888 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.glass-card {
+  background: rgba(17, 17, 17, 0.8);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.btn-primary {
+  @apply bg-white text-black font-medium px-6 py-3 rounded-full transition-all duration-200 hover:bg-gray-100 hover:scale-105;
+}
+
+.btn-secondary {
+  @apply bg-transparent border border-white/20 text-white font-medium px-6 py-3 rounded-full transition-all duration-200 hover:bg-white/10 hover:border-white/30;
+}
+
+.btn-border {
+  @apply border border-white/20 text-white font-medium px-6 py-3 rounded-full transition-all duration-200 hover:bg-white/10 flex items-center gap-2;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.marquee-container:hover .marquee-content {
+  animation-play-state: paused;
+}
